@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flask CI/CD Demo</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 40px; background-color: #f5f5f5; }
+        .container { max-width: 600px; margin: 0 auto; background: white; padding: 30px; border-radius: 8px; box-shadow: 0 2px 10px rgba(0,0,0,0.1); }
+        .status { color: #28a745; font-weight: bold; }
+        .info { background: #e9ecef; padding: 15px; border-radius: 4px; margin: 20px 0; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Flask CI/CD Demo</h1>
+        <p class="status">✅ Application is running successfully!</p>
+        
+        <div class="info">
+            <h3>Deployment Information:</h3>
+            <p><strong>Version:</strong> {{ version }}</p>
+            <p><strong>Request Time:</strong> {{ timestamp }}</p>
+            <p><strong>Status:</strong> <span class="status">Active</span></p>
+        </div>
+        
+        <h3>API Endpoints:</h3>
+        <ul>
+            <li><a href="/health">/health</a> - Application health check</li>
+            <li><a href="/api/info">/api/info</a> - Application information</li>
+        </ul>
+        
+        <p><small>This is a simple application for testing CI/CD pipeline</small></p>
+    </div>
+</body>
+</html>
+
